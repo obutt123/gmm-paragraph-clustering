@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+oz.txt
+gmm_paragraphs_results.json
